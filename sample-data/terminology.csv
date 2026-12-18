@@ -4,7 +4,7 @@ Match phases,FBSO,First-Ball SideOut: winning the rally on the first attack afte
 Match phases,Transition,"Play after a dig: dig → set → attack. Tracked in Entry columns O–S (`Dig`, `Set`, `Attack`, `Result`, `Block`)."
 Match phases,In-system,Reception good enough that the setter has all attacking options available.
 Match phases,OOS,"Out Of System: reception/set forces a high ball to one attacker. Coded by set type `X` (left), `Y` (right), `Z` (back)."
-Match phases,Rotation (Rot),The team's rotational position 1–6 when receiving serve.
+Match phases,Rotation (Rot),"The team's rotational position 1–6 when receiving serve. In this sample the team played a 6–2, so the setter was never in the front row and rotations 4–6 barely appear in the sideout data."
 Match phases,Push (2/4),"Direction the reception is pushed: `4` = toward the left side (zone 4), `2` = toward the right side (zone 2). Tracked to see what the setter chooses next — a long-distance or short-distance set. A left-pushed pass set to the outside is predictable and can be scouted; for passers, a left push is better than a right push because setting in front of the body is easier than setting behind. Reported as Push4 / Push2, and per passer as LPass / RPass."
 Entry sheet columns,Setter,Player ID of the setter for this rally. The value carries down automatically while the same setter stays in.
 Entry sheet columns,Rot,Rotation (1–6).
@@ -44,33 +44,33 @@ Serve types (ServeType),JF,Jump float
 Serve types (ServeType),SF,Standing float
 Serve types (ServeType),TS,Topspin
 Serve types (ServeType),JS,Jump spin — technically the same serve as `TS`; the R scripts merge `JS` into `TS` so they are analysed as one serve type
-Set types (SetType),72,72 — Left
-Set types (SetType),71,Shoot — Left
-Set types (SetType),61,Gap — Left
-Set types (SetType),52,52 — Left
-Set types (SetType),51,51 — Left
-Set types (SetType),51S,Power — Left
-Set types (SetType),99,Red — Left
-Set types (SetType),32S,Curl — Middle
-Set types (SetType),32,32 — Middle
-Set types (SetType),31,31 — Middle
-Set types (SetType),31S,6 — Middle
-Set types (SetType),31X,Toe — Middle
-Set types (SetType),21S,Z — Middle
-Set types (SetType),21,21 — Middle
-Set types (SetType),81,Bic — Middle
-Set types (SetType),82,Pipe — Middle
-Set types (SetType),22S,I — Right
-Set types (SetType),11S,Flare — Right
-Set types (SetType),22,22 — Right
-Set types (SetType),12,12 — Right
-Set types (SetType),11,11 — Right
-Set types (SetType),91S,Gold — Right
-Set types (SetType),91,Black — Right
-Set types (SetType),D,Dump — Middle (setter attack)
-Set types (SetType),X,OOSL — Out-of-system left
-Set types (SetType),Y,OOSR — Out-of-system right
-Set types (SetType),Z,OOSB — Out-of-system back
+Set types (SetType),72,72 — Left — High ball to the outside pin
+Set types (SetType),71,Shoot — Left — Fast ball to the outside pin
+Set types (SetType),61,Gap — Left — Gap set between the 3 ball and the pin; inside set for the outside hitter
+Set types (SetType),52,"52 — Left — High 3 set, usually for an outside hitter coming inside or a higher middle ball"
+Set types (SetType),51,"51 — Left — 3 ball (3 metres in front of the setter); fast ball, usually to the middle hitter"
+Set types (SetType),51S,Power — Left — 51 run as a slide
+Set types (SetType),99,Red — Left — Back-row attack from left back
+Set types (SetType),32S,"Curl — Middle — High ball in the middle of the net, run as a slide"
+Set types (SetType),32,32 — Middle — High ball in the middle of the net; sometimes run by pin hitters or slower/taller middles
+Set types (SetType),31,31 — Middle — 1 ball / quick ball right in front of the setter
+Set types (SetType),31S,6 — Middle — 31 run as a one-leg slide
+Set types (SetType),31X,"Toe — Middle — 31 with a small push, often run by the middle coming from behind the setter"
+Set types (SetType),21S,"Z — Middle — 1 ball behind the setter, run as a slide"
+Set types (SetType),21,21 — Middle — 1 ball behind the setter
+Set types (SetType),81,Bic — Middle — Fast set for the middle-back attacker
+Set types (SetType),82,Pipe — Middle — High ball for the middle-back attacker
+Set types (SetType),22S,"I — Right — Fast, short slide, halfway between the setter and the right-side pin"
+Set types (SetType),11S,Flare — Right — Slide to the actual right-side pin
+Set types (SetType),22,22 — Right — Like 22S but not a slide and a bit higher; often run by the right-side hitter
+Set types (SetType),12,12 — Right — High ball to the right pin
+Set types (SetType),11,11 — Right — Fast ball to the right pin
+Set types (SetType),91S,"Gold — Right — Set for the right-back attacker on the slide line, run as a one-leg slide"
+Set types (SetType),91,Black — Right — Set for the right-back attacker
+Set types (SetType),D,Dump — Middle — Setter dump (setter attack)
+Set types (SetType),X,OOSL — Out-of-system left — Out-of-system high ball to the left
+Set types (SetType),Y,OOSR — Out-of-system right — Out-of-system high ball to the right
+Set types (SetType),Z,OOSB — Out-of-system back — Out-of-system high ball to the back row
 Player statistics (abbreviations),Played,Sets played
 Player statistics (abbreviations),Won,Sets won
 Player statistics (abbreviations),Win%,Won / Played
