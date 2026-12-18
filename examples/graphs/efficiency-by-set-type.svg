@@ -14,13 +14,14 @@
     }
   ]]></style>
 </defs>
-<rect width='100%' height='100%' style='stroke: none; fill: none;'/>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
 <defs>
   <clipPath id='cpMC4wMHw1NDAuMDB8MC4wMHwzNzQuNDA='>
     <rect x='0.00' y='0.00' width='540.00' height='374.40' />
   </clipPath>
 </defs>
 <g clip-path='url(#cpMC4wMHw1NDAuMDB8MC4wMHwzNzQuNDA=)'>
+<rect x='0.000000000000064' y='0.00' width='540.00' height='374.40' style='stroke-width: 1.26; stroke: none; fill: #FFFFFF;' />
 </g>
 <defs>
   <clipPath id='cpNTYuNDB8NTMzLjUyfDQ2LjcyfDMzNi41Mg=='>
@@ -28,6 +29,7 @@
   </clipPath>
 </defs>
 <g clip-path='url(#cpNTYuNDB8NTMzLjUyfDQ2LjcyfDMzNi41Mg==)'>
+<rect x='56.40' y='46.72' width='477.12' height='289.80' style='stroke-width: 1.26; stroke: none; fill: #FFFFFF;' />
 <polyline points='147.72,336.52 147.72,46.72 ' style='stroke-width: 0.63; stroke: #EBEBEB; stroke-linecap: butt;' />
 <polyline points='286.97,336.52 286.97,46.72 ' style='stroke-width: 0.63; stroke: #EBEBEB; stroke-linecap: butt;' />
 <polyline points='426.23,336.52 426.23,46.72 ' style='stroke-width: 0.63; stroke: #EBEBEB; stroke-linecap: butt;' />
@@ -76,23 +78,23 @@
 <text x='516.54' y='63.55' style='font-size: 10.24px; font-family: "Liberation Sans";' textLength='58.84px' lengthAdjust='spacingAndGlyphs'>0.311 (n=61)</text>
 </g>
 <g clip-path='url(#cpMC4wMHw1NDAuMDB8MC4wMHwzNzQuNDA=)'>
-<text x='50.57' y='327.06' text-anchor='end' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='27.37px' lengthAdjust='spacingAndGlyphs'>OOSL</text>
-<text x='50.57' y='305.11' text-anchor='end' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='11.88px' lengthAdjust='spacingAndGlyphs'>72</text>
-<text x='50.57' y='283.15' text-anchor='end' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='11.88px' lengthAdjust='spacingAndGlyphs'>31</text>
-<text x='50.57' y='261.20' text-anchor='end' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='19.79px' lengthAdjust='spacingAndGlyphs'>Gap</text>
-<text x='50.57' y='239.24' text-anchor='end' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='11.88px' lengthAdjust='spacingAndGlyphs'>52</text>
-<text x='50.57' y='217.29' text-anchor='end' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='24.06px' lengthAdjust='spacingAndGlyphs'>Flare</text>
-<text x='50.57' y='195.33' text-anchor='end' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='28.45px' lengthAdjust='spacingAndGlyphs'>Shoot</text>
-<text x='50.57' y='173.38' text-anchor='end' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='11.88px' lengthAdjust='spacingAndGlyphs'>11</text>
-<text x='50.57' y='151.43' text-anchor='end' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='11.88px' lengthAdjust='spacingAndGlyphs'>51</text>
-<text x='50.57' y='129.47' text-anchor='end' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='3.52px' lengthAdjust='spacingAndGlyphs'>I</text>
-<text x='50.57' y='107.52' text-anchor='end' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='5.94px' lengthAdjust='spacingAndGlyphs'>6</text>
-<text x='50.57' y='85.56' text-anchor='end' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='11.88px' lengthAdjust='spacingAndGlyphs'>32</text>
-<text x='50.57' y='63.61' text-anchor='end' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='5.94px' lengthAdjust='spacingAndGlyphs'>Z</text>
-<text x='78.09' y='349.78' text-anchor='middle' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='14.67px' lengthAdjust='spacingAndGlyphs'>0.0</text>
-<text x='217.34' y='349.78' text-anchor='middle' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='14.67px' lengthAdjust='spacingAndGlyphs'>0.1</text>
-<text x='356.60' y='349.78' text-anchor='middle' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='14.67px' lengthAdjust='spacingAndGlyphs'>0.2</text>
-<text x='495.86' y='349.78' text-anchor='middle' style='font-size: 10.40px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='14.67px' lengthAdjust='spacingAndGlyphs'>0.3</text>
+<text x='50.57' y='327.06' text-anchor='end' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='27.37px' lengthAdjust='spacingAndGlyphs'>OOSL</text>
+<text x='50.57' y='305.11' text-anchor='end' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='11.88px' lengthAdjust='spacingAndGlyphs'>72</text>
+<text x='50.57' y='283.15' text-anchor='end' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='11.88px' lengthAdjust='spacingAndGlyphs'>31</text>
+<text x='50.57' y='261.20' text-anchor='end' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='19.79px' lengthAdjust='spacingAndGlyphs'>Gap</text>
+<text x='50.57' y='239.24' text-anchor='end' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='11.88px' lengthAdjust='spacingAndGlyphs'>52</text>
+<text x='50.57' y='217.29' text-anchor='end' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='24.06px' lengthAdjust='spacingAndGlyphs'>Flare</text>
+<text x='50.57' y='195.33' text-anchor='end' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='28.45px' lengthAdjust='spacingAndGlyphs'>Shoot</text>
+<text x='50.57' y='173.38' text-anchor='end' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='11.88px' lengthAdjust='spacingAndGlyphs'>11</text>
+<text x='50.57' y='151.43' text-anchor='end' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='11.88px' lengthAdjust='spacingAndGlyphs'>51</text>
+<text x='50.57' y='129.47' text-anchor='end' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='3.52px' lengthAdjust='spacingAndGlyphs'>I</text>
+<text x='50.57' y='107.52' text-anchor='end' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='5.94px' lengthAdjust='spacingAndGlyphs'>6</text>
+<text x='50.57' y='85.56' text-anchor='end' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='11.88px' lengthAdjust='spacingAndGlyphs'>32</text>
+<text x='50.57' y='63.61' text-anchor='end' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='5.94px' lengthAdjust='spacingAndGlyphs'>Z</text>
+<text x='78.09' y='349.78' text-anchor='middle' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='14.67px' lengthAdjust='spacingAndGlyphs'>0.0</text>
+<text x='217.34' y='349.78' text-anchor='middle' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='14.67px' lengthAdjust='spacingAndGlyphs'>0.1</text>
+<text x='356.60' y='349.78' text-anchor='middle' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='14.67px' lengthAdjust='spacingAndGlyphs'>0.2</text>
+<text x='495.86' y='349.78' text-anchor='middle' style='font-size: 10.40px; font-family: "Liberation Sans";' textLength='14.67px' lengthAdjust='spacingAndGlyphs'>0.3</text>
 <text x='294.96' y='364.80' text-anchor='middle' style='font-size: 13.00px; font-family: "Liberation Sans";' textLength='206.92px' lengthAdjust='spacingAndGlyphs'>Efficiency (kills - errors) / attempts</text>
 <text transform='translate(15.76,191.62) rotate(-90)' text-anchor='middle' style='font-size: 13.00px; font-family: "Liberation Sans";' textLength='115.46px' lengthAdjust='spacingAndGlyphs'>Set type (team call)</text>
 <text x='56.40' y='37.12' style='font-size: 13.00px; font-family: "Liberation Sans";' textLength='251.42px' lengthAdjust='spacingAndGlyphs'>Set types with at least 50 first-ball attacks</text>
