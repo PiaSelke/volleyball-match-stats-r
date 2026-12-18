@@ -52,7 +52,7 @@ Every code and abbreviation — reception scale, set calls, push direction, FBSO
 ```
 docs/terminology.md        explanation, codes and abbreviations
 examples/                  season statistics tables + graphs
-sample-data/               roster, terminology table, 3 sample matches
+sample-data/               roster + 3 sample matches (entry/sideout/player tables)
 code-snippets/             selected R code (import, derived stats, decision report, FBSO)
 ```
 
