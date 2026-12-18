@@ -82,37 +82,37 @@ In serve-receive plays, `*`, `/` and `//` are the **first-ball sideout (FBSO)** 
 
 ### Set types (SetType)
 
-Codes follow the common convention (names are the team's own calls; renaming them to universal VolleyMetrics / international terms is a possible future cleanup): first digit = attacker position/tempo family, second digit = tempo, `S` = slide/behind-the-setter variant. The R scripts recode them to names and group them by attack direction.
+This is the team's own set-call system: the first digit indicates the attacker's position/tempo family, the second digit the tempo, and an `S` suffix marks a slide (one-leg, behind-the-setter approach) variant. The names are the calls used in the gym; the Explanation column describes what each set actually is, in plain volleyball terms, so the system is readable without knowing the calls.
 
-| Code | Name | Direction |
-|---|---|---|
-| 72 | 72 | Left |
-| 71 | Shoot | Left |
-| 61 | Gap | Left |
-| 52 | 52 | Left |
-| 51 | 51 | Left |
-| 51S | Power | Left |
-| 99 | Red | Left |
-| 32S | Curl | Middle |
-| 32 | 32 | Middle |
-| 31 | 31 | Middle |
-| 31S | 6 | Middle |
-| 31X | Toe | Middle |
-| 21S | Z | Middle |
-| 21 | 21 | Middle |
-| 81 | Bic | Middle |
-| 82 | Pipe | Middle |
-| 22S | I | Right |
-| 11S | Flare | Right |
-| 22 | 22 | Right |
-| 12 | 12 | Right |
-| 11 | 11 | Right |
-| 91S | Gold | Right |
-| 91 | Black | Right |
-| D | Dump | Middle (setter attack) |
-| X | OOSL | Out-of-system left |
-| Y | OOSR | Out-of-system right |
-| Z | OOSB | Out-of-system back |
+| Code | Name | Direction | Explanation |
+|---|---|---|---|
+| 72 | 72 | Left | High ball to the outside pin |
+| 71 | Shoot | Left | Fast ball to the outside pin |
+| 61 | Gap | Left | Gap set between the 3 ball and the pin; inside set for the outside hitter |
+| 52 | 52 | Left | High 3 set, usually for an outside hitter coming inside or a higher middle ball |
+| 51 | 51 | Left | 3 ball (3 metres in front of the setter); fast ball, usually to the middle hitter |
+| 51S | Power | Left | 51 run as a slide |
+| 99 | Red | Left | Back-row attack from left back |
+| 32S | Curl | Middle | High ball in the middle of the net, run as a slide |
+| 32 | 32 | Middle | High ball in the middle of the net; sometimes run by pin hitters or slower/taller middles |
+| 31 | 31 | Middle | 1 ball / quick ball right in front of the setter |
+| 31S | 6 | Middle | 31 run as a one-leg slide |
+| 31X | Toe | Middle | 31 with a small push, often run by the middle coming from behind the setter |
+| 21S | Z | Middle | 1 ball behind the setter, run as a slide |
+| 21 | 21 | Middle | 1 ball behind the setter |
+| 81 | Bic | Middle | Fast set for the middle-back attacker |
+| 82 | Pipe | Middle | High ball for the middle-back attacker |
+| 22S | I | Right | Fast, short slide, halfway between the setter and the right-side pin |
+| 11S | Flare | Right | Slide to the actual right-side pin |
+| 22 | 22 | Right | Like 22S but not a slide and a bit higher; often run by the right-side hitter |
+| 12 | 12 | Right | High ball to the right pin |
+| 11 | 11 | Right | Fast ball to the right pin |
+| 91S | Gold | Right | Set for the right-back attacker on the slide line, run as a one-leg slide |
+| 91 | Black | Right | Set for the right-back attacker |
+| D | Dump | Middle | Setter dump (setter attack) |
+| X | OOSL | Out-of-system left | Out-of-system high ball to the left |
+| Y | OOSR | Out-of-system right | Out-of-system high ball to the right |
+| Z | OOSB | Out-of-system back | Out-of-system high ball to the back row |
 
 ## Player statistics (abbreviations)
 
